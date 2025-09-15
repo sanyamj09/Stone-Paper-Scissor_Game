@@ -1,0 +1,97 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.main-heading{
+    text-align: center;
+    padding-top: 0.75rem;
+    padding-bottom: 0.75rem;
+    font-family: 'Poppins', sans-serif;
+    color: #333;
+    background-color: rgb(15, 10, 63);
+    color: white;
+    font-size: 2rem;
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+    
+    gap: 3rem;
+    margin-top: 3rem;
+}
+
+.choice{
+    width: 130px;
+    height: 130px;
+    border: 2px solid black;
+    border-radius: 50%;
+    
+}
+.choice:hover{
+    cursor: pointer;
+    transform: scale(1.1);
+    transition: all 0.3s ease-in-out;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.3);
+}
+.rock{
+    background-image: url('rock.jpg');
+    background-position: center;
+    background-size: cover;
+    object-fit: cover;
+}
+.paper{
+    background-image: url('paper_final.png');
+    background-size: cover;
+    object-fit: cover;
+    background-position: center;
+}
+.scissors{
+    background-image: url('scissors.png');
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    object-fit: cover;
+    background-size: cover;
+    background-position: center;
+}
+
+.score{
+    display: flex;
+    justify-content: center;
+    gap: 8rem;
+    font-size: larger;
+    margin-top: 5rem;
+}
+
+#user-score, #computer-score{
+    font-family: 'Poppins', sans-serif;
+    font-size: 5rem;
+    color: #333;
+}
+
+.msg-container{
+    display: flex;
+    justify-content: center;
+}
+
+.msg{
+    
+    margin-top: 5rem;
+    font-family: 'Poppins', sans-serif;
+    font-size: 3rem;
+    color: #7A4ED9;
+    background-color: #F7DB58;
+    padding: 0.5rem 1rem;
+    border-radius: 1.5rem;
+
+    
+}
+.msg:hover{
+    cursor: pointer;
+    transform: skew(10deg);
+    transition: all 0.3s ease-in-out;
+    box-shadow: 0px 0px 10px hsla(259, 65%, 58%, 0.7);
+}
